@@ -54,7 +54,7 @@
 				<div class="container">
 				</div>
 				<div class="copyright">
-					&copy; Untitled. All rights reserved.
+					&copy; Katusha02.Some rights.
 				</div>
 			</footer>
 
