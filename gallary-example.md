@@ -1,1 +1,1 @@
-/*<a href="original image"><img src="image it cuts" alt="anything or leave it blank" width="300" height="150"/></a> */
+<!--<a href="original image"><img src="image it cuts" alt="anything or leave it blank" width="300" height="150"/></a> -->
